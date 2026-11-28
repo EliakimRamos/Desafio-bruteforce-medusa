@@ -9,9 +9,8 @@ Antes de começarmos vamos fazer a enumeração dos pontos vuneravel do nosso al
 ## Alvo 1
 
 Aqui vamos descobrir o ip da maquina que vai sofrer o ataque.
-<img href="imagens/pegandoipdoalvo.png">
+![Resultado do teste](imagens/pegandoipdoalvo.png)
 
 agora que temos o ip vamos para Kali procurar por brechas na segurança.
 
-![Resultado do teste]
-(imagens/vunerabilidades.png)
+![Resultado do teste](imagens/vunerabilidades.png)
